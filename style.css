@@ -1,0 +1,52 @@
+h1{
+    background-color: aqua;
+    font-size: xx-large;
+    font-style: normal;
+    padding: 50px;
+    text-align: center;
+}
+
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;            
+  margin: 0;                
+}
+p{
+    font-variant: initial;
+    font-size: large;
+    background-color: beige;
+    font-style: italic;
+    text-align: center;
+}
+button{
+    background-color: burlywood;
+    padding: 20px;;
+    font-size: medium;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 0vw;
+    margin: 20px auto;
+}
+button:hover{
+    background-color: brown;
+}
+img {
+  display: block;
+  margin: 20px auto;
+}
+a {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: blue;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: darkred;
+  text-decoration: underline;
+}
+
